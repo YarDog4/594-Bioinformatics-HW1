@@ -1,0 +1,85 @@
+NetID: yarddoga
+Name: Yaren Dogan
+
+Academic Integrity Statement: "I have read and agree to the terms of the COSC 494/594 Honor Code."
+
+Note: I have used Python Version 3.13.3
+
+3. Reverse Complement Generator
+In order to run reverse_complement.py type in "python reverse_complement.py" in the terminal
+
+4. Nucleotide and Dinucleotide Frequencies
+In order to run frequency_analysis.py type in "python frequency_analysis.py" in the terminal
+
+For the frequency of each nucleotide:
+Frequency of A:  0.2542987918024
+Frequency of C:  0.234258381097687
+Frequency of G:  0.264318997154756
+Frequency of T:  0.247123829945157
+
+For the frequency of each dinucleotide:
+The frequency of AA is 0.076120572347532
+The frequency of AC is 0.053049358789328
+The frequency of AG is 0.056327574120655
+The frequency of AT is 0.068801286544885
+The frequency of CA is 0.066306544060039
+The frequency of CC is 0.051482413096367
+The frequency of CG is 0.064182920291947
+The frequency of CT is 0.052286503649334
+The frequency of GA is 0.067131252319492
+The frequency of GC is 0.074533008948085
+The frequency of GG is 0.065564306626531
+The frequency of GT is 0.057069811554163
+The frequency of TA is 0.044740423075337
+The frequency of TC is 0.055193600263907
+The frequency of TG is 0.078223578409138
+The frequency of TT is 0.068966228196775
+
+6. Sequence Probability Modeling
+To run this file, you need to type in this command: python model_probability.py
+This is the answer you should receive:
+Log probability of the Neanderthal sequence using the multinomial model:  -452.6623122327
+Log probability of the Neanderthal sequence using third-order Markov:  -451.7966057822
+
+7. Markov-Based Random Sequence Generator
+To run this file, you need to type in this command: python markov_generator.py
+The generated file's name should be: markov_simulated.fasta
+
+To see if I generated my sequence clearly, I tried looking at the frequencies of dinucleotides
+This below is the frequency of dinucleotides in human_mito.fasta:
+The frequency of AA is 0.096807290723641
+The frequency of AC is 0.090228740418854
+The frequency of AG is 0.047981169654173
+The frequency of AT is 0.074295370873318
+The frequency of CA is 0.092642887319693
+The frequency of CC is 0.106886354034643
+The frequency of CG is 0.026253847546623
+The frequency of CT is 0.086909288430201
+The frequency of GA is 0.036996801255356
+The frequency of GC is 0.042911461162412
+The frequency of GG is 0.025650310821413
+The frequency of GT is 0.025288188786288
+The frequency of TA is 0.082865592371296
+The frequency of TC is 0.072665821715251
+The frequency of TG is 0.030961434003259
+The frequency of TT is 0.060595087211057
+
+This is the dinucleotide frequency of the markov generated DNA sequence:
+The frequency of AA is 0.097900000000000
+The frequency of AC is 0.092450000000000
+The frequency of AG is 0.047100000000000
+The frequency of AT is 0.072300000000000
+The frequency of CA is 0.094100000000000
+The frequency of CC is 0.108000000000000
+The frequency of CG is 0.026150000000000
+The frequency of CT is 0.088250000000000
+The frequency of GA is 0.036600000000000
+The frequency of GC is 0.043000000000000
+The frequency of GG is 0.024700000000000
+The frequency of GT is 0.024650000000000
+The frequency of TA is 0.081150000000000
+The frequency of TC is 0.073000000000000
+The frequency of TG is 0.031000000000000
+The frequency of TT is 0.059600000000000
+
+The dinucleotide frequencies are similar when compared to the markov generated sequence, so the generated DNA sequence is realistic
